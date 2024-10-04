@@ -24,6 +24,6 @@ BoGo! es una idea sencilla e innovadora que permite a los usuarios tener al alca
 [[Casos de Uso y Clases]]
 
 ## Presentación de la propuesta
-[Presentación](https://github.com/compumovil2020/BoGo/blob/master/SOFTWARE-BLEU-Pitch-Deck.pdf)
+[Presentación](https://github.com/maac99/BoGo/blob/master/SOFTWARE-BLEU-Pitch-Deck.pdf)
 ## Prototipos de diseño
 [[Mockups]]
